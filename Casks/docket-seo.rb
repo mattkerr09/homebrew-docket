@@ -1,9 +1,9 @@
 cask "docket-seo" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.3.174"
-  sha256 arm:   "526f1e1f6532f668af59b9017750337be36be7d38966a8a8acabb042b5a26683",
-         intel: "527f86396a8cd384fdef0b52895769f3087b8117667bc80afbc58882adcdc3a8"
+  version "1.3.175"
+  sha256 arm:   "746c760d4739ae127349b8b92be84b8d52316b6a3727cf65de92ce44f5dfc6f0",
+         intel: "ef6224c1a323ad88cc667fd06a1b58d9992aac36c90dc3c64e84ed16bb51357c"
 
   url "https://github.com/mattkerr09/docket-site/releases/download/v#{version}/Check-Engine-SEO-#{version}-#{arch}.dmg",
       verified: "github.com/mattkerr09/docket-site/"
