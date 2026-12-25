@@ -2,7 +2,7 @@
 
 [Check Engine SEO](https://checkengineseo.com/?utm_source=github) audits a website for SEO problems on your own Mac. This tap installs the app.
 
-**Price: 50% off, only $19.50 until December 24, then 33% off, only $26.13 until January 31.** One payment.
+**Price: 27% off, only $28.47 until January 31.** One payment.
 
 ```sh
 brew install --cask mattkerr09/docket/docket-seo
